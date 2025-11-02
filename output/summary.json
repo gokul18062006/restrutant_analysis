@@ -1,0 +1,18 @@
+{
+  "rows": 9551,
+  "top3_cuisines": {
+    "count": {
+      "North Indian": 3960,
+      "Chinese": 2735,
+      "Fast Food": 1986
+    },
+    "percentage_of_restaurants": {
+      "North Indian": 41.46,
+      "Chinese": 28.64,
+      "Fast Food": 20.79
+    }
+  },
+  "city_with_most_restaurants": "New Delhi",
+  "city_with_highest_avg_rating": "Inner City",
+  "percentage_online_delivery": 25.66
+}
